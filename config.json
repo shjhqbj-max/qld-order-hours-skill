@@ -1,0 +1,31 @@
+{
+  "name": "qld-order-hours",
+  "version": "2.0.0",
+  "description": "订单并发数统计工具，从API直接拉取数据生成并发统计报告",
+  "triggers": [
+    "统计并发数",
+    "订单并发统计",
+    "qld-order-hours",
+    "并发数分析",
+    "订单统计",
+    "并发数"
+  ],
+  "command": "python3 ~/.openclaw/workspace/skills/qld-order-hours-skill/scripts/qld-order-hours-skill.py",
+  "parameters": {
+    "begin": {
+      "type": "string",
+      "description": "开始日期 (YYYY-MM-DD)",
+      "required": true
+    },
+    "end": {
+      "type": "string",
+      "description": "结束日期 (YYYY-MM-DD, 默认开始日期+6天)",
+      "required": false
+    },
+    "token": {
+      "type": "string",
+      "description": "接口 Token",
+      "required": false
+    }
+  }
+}

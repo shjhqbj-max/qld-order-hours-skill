@@ -1,0 +1,4 @@
+#!/bin/bash
+# QLD Order Hours Skill - 订单并发数统计工具
+
+python3 ~/.openclaw/workspace/qld-order-hours.py "$@"
